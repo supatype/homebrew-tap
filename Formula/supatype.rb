@@ -7,28 +7,28 @@
 class Supatype < Formula
   desc "Type-first platform for PostgreSQL"
   homepage "https://supatype.com"
-  version "0.37.0"
+  version "0.38.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://releases.supatype.com/cli/v0.37.0/supatype-cli-darwin-arm64.tar.gz"
-      sha256 "28a913b91978c1c07f5abd8fe64691df4ef1557933418c22622bac746aea4e44"
+      url "https://releases.supatype.com/cli/v0.38.0/supatype-cli-darwin-arm64.tar.gz"
+      sha256 "04cb27cd4e77cf7250a254ade44d7248b662917473a3db9e7fe9a73622b977a8"
     end
     on_intel do
-      url "https://releases.supatype.com/cli/v0.37.0/supatype-cli-darwin-amd64.tar.gz"
-      sha256 "474f71636d55701f778001e9fed260a5ab72bbe38697f6bf388aa2747a01f306"
+      url "https://releases.supatype.com/cli/v0.38.0/supatype-cli-darwin-amd64.tar.gz"
+      sha256 "878217280ce5d8cd8103d8e448731b2a71315a055b65df3a28006b369d20fbe7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.supatype.com/cli/v0.37.0/supatype-cli-linux-arm64.tar.gz"
-      sha256 "5574a4b8eba29e20c4cd840d049a68c95a312c370500a1e72b4f4265521e8e55"
+      url "https://releases.supatype.com/cli/v0.38.0/supatype-cli-linux-arm64.tar.gz"
+      sha256 "9b6941c92976a8906a6161c2bb531978eb3f57338cb86e95090b004f0414b1e5"
     end
     on_intel do
-      url "https://releases.supatype.com/cli/v0.37.0/supatype-cli-linux-amd64.tar.gz"
-      sha256 "930dbd0e8fba787650367471f27dbda218b95bae548aac4b62bbe633687082ed"
+      url "https://releases.supatype.com/cli/v0.38.0/supatype-cli-linux-amd64.tar.gz"
+      sha256 "c0842a720e005b72e99f865b836bcba21aaf908f88ce0eb5a29a30d7dd0bc869"
     end
   end
 
